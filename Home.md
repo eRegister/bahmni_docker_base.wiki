@@ -6,7 +6,7 @@ Before we follow the steps on how to prepare the server, we first have to instal
 
 # Installing Docker
 
-* To install Docker, please follow the instructions detailed in https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04. _these instructions were written for Ubuntu 16 but still work perfectly for Ubuntu 18_
+* To install Docker, please follow the instructions detailed in https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04. _these instructions were written for Ubuntu 16 but work perfectly for Ubuntu 18_
 
 ## Pulling the docker image and running it as a container
 * To pull the docker, it's not necessary to login from the terminal, just run the following:
