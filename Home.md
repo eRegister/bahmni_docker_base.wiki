@@ -22,7 +22,16 @@ Often times, we're going to encounter situations where a container is running bu
 3. `services start openmrs`
 4. `services start bahmni-reports`
 
-Now you should be able to see eRegister when you browse to http://192.168.8.10/bahmni/home. *you'll use the IP address of your server. 
+Now you should be able to see eRegister when you browse to http://192.168.8.10/bahmni/home. *you'll use the IP address of your server*  
+
+##Enabling/Disabling Locations
+Depending on the health facility where the server will be deployed, we'll have to either enable or disable locations in the database.
+To do that, browse to http://192.168.8.10/mydb and use the following credentials. *remember to use your IP address*
+
+* username: 
+* password: 
+
+Browse to the SQL tab and run the following `sql loading...`
 
 ## Configuring Backup
 CONTENT LOADING....
