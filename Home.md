@@ -32,9 +32,18 @@ To do all of these, it is highly recommended that we run all of our sql queries 
 * username: 
 * password: 
 
-Browse to the SQL tab and run the following `sql loading...`
+On the left pane, you'll see a list of databases, click on `openmrs`. All of the locations are managed by a `location` table. If for example you're in Motebang Hospital, to see all of the locations for Motebang Hospital, run the following query: 
 
-## Configuring Backup
+`SELECT location_id, name, retired
+FROM location
+WHERE name LIKE '%mote%'`
+
+`1` is for when retired is `TRUE` and `0` is when retired is `FALSE`. To enable locations we have to set retired to `0`. So it will be done with the following `UPDATE` query:
+
+ 
+
+Browse to the SQL tab and run the following `sql loading...`
+ ## Configuring Backup
 CONTENT LOADING....
  
 
