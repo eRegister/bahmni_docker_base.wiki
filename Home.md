@@ -24,9 +24,10 @@ Often times, we're going to encounter situations where a container is running bu
 
 Now you should be able to see eRegister when you browse to http://192.168.8.10/bahmni/home. *you'll use the IP address of your server*  
 
-##Enabling/Disabling Locations
+## Enabling/Disabling Locations
+
 Depending on the health facility where the server will be deployed, we'll have to either enable or disable locations in the database.
-To do that, browse to http://192.168.8.10/mydb and use the following credentials. *remember to use your IP address*
+To do all of these, it is highly recommended that we run all of our sql queries through phpMyAdmin and shy away from using CLI. Browse to http://192.168.8.10/mydb and use the following credentials. *remember to use your IP address*
 
 * username: 
 * password: 
