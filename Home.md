@@ -38,13 +38,20 @@ On the left pane, you'll see a list of databases, click on `openmrs`. All of the
 FROM location
 WHERE name LIKE '%mote%'`
 
-The query above will give you the following results
 
+`1` is for when retired is `TRUE` and `0` is when retired is `FALSE`. To enable locations we have to set retired to `0`. 
+ * So it will be done with the following `UPDATE` query:
+`UPDATE location
+SET retired = 0, 
+WHERE location_id=121;`
+to enable `Motebang Hospital`
+ * So it will be done with the following `UPDATE` query:
+`UPDATE location
+SET retired = 0, 
+WHERE location_id=122;`
+to enable `ART Corner Motebang Hospital`
+* ...and so on and so fourth...
 
-
-`1` is for when retired is `TRUE` and `0` is when retired is `FALSE`. To enable locations we have to set retired to `0`. So it will be done with the following `UPDATE` query:
-
- 
 
  ## Configuring Backup
 CONTENT LOADING....
