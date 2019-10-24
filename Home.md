@@ -38,11 +38,14 @@ On the left pane, you'll see a list of databases, click on `openmrs`. All of the
 FROM location
 WHERE name LIKE '%mote%'`
 
+The query above will give you the following results
+
+
+
 `1` is for when retired is `TRUE` and `0` is when retired is `FALSE`. To enable locations we have to set retired to `0`. So it will be done with the following `UPDATE` query:
 
  
 
-Browse to the SQL tab and run the following `sql loading...`
  ## Configuring Backup
 CONTENT LOADING....
  
