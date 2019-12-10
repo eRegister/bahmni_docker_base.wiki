@@ -17,7 +17,7 @@ Before we follow the steps on how to prepare the server, we first have to instal
 * To check that indeed we have a container running, you can do `docker ps`. 
 * Navigate into the container using the command,`docker exec -it openmrseregister bash`
 * Once you have landed into the container start mysqld service, login to a database without a password
-* Source OpenMRS_Start_up_Schema_V1.sql
+* `source OpenMRS_Start_up_Schema_V1.sql`
 
 ## Starting Services
 Often times, we're going to encounter situations where a container is running but the services inside the container are not, to start your services running the following commands in this order:
