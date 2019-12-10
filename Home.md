@@ -11,10 +11,13 @@ Before we follow the steps on how to prepare the server, we first have to instal
 ## Pulling the docker image and running it as a container
 * In situations of poor internet connectivity where we're committing and sharing images using sneakernet, please follow the guide in [here](Working-with-Docker-Images-Locally)
 * To pull the docker, it's not necessary to login from the terminal, just run the following:
-`docker pull omrsregrepo/bahmni_base:22102019`
+`docker pull omrsregrepo/bahmni_base:10122019`
 * After the image has been pulled you should be able to see it when you do `docker images`
-* A container is a running instance of an image. The last step is to run our image to make container with `docker run -e container_name=openmrseregister -it -d --restart always -p 443:443 -p 80:80 -p 8069:8069 -p 8000:8000 --privileged --name openmrseregister -v openmrseregister:/openmrseregister omrsregrepo/bahmni_base:18112018 /bin/bash`
+* A container is a running instance of an image. The last step is to run our image to make container with `docker run -e container_name=openmrseregister -it -d --restart always -p 443:443 -p 80:80 -p 8069:8069 -p 8000:8000 --privileged --name openmrseregister -v openmrseregister:/openmrseregister omrsregrepo/bahmni_base:10122019 /bin/bash`
 * To check that indeed we have a container running, you can do `docker ps`. 
+* Navigate into the container using the command: docker exec -it openmrseregister bash
+*Once you have landed into the container start mysqld service, login to a database without a password.
+
 
 ## Starting Services
 Often times, we're going to encounter situations where a container is running but the services inside the container are not, to start your services running the following commands in this order:
@@ -23,7 +26,7 @@ Often times, we're going to encounter situations where a container is running bu
 3. `services start openmrs`
 4. `services start bahmni-reports`
 
-Now you should be able to see eRegister when you browse to http://192.168.8.10/bahmni/home. *you'll use the IP address of your server*  
+Now you should be able to see eRegister when you browse to http://server_IP/bahmni/home. *you'll use the IP address of your server*  
 
 ## Enabling/Disabling Locations
 
