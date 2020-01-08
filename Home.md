@@ -21,10 +21,10 @@ Before we follow the steps on how to prepare the server, we first have to instal
 
 ## Starting Services
 Often times, we're going to encounter situations where a container is running but the services inside the container are not, to start your services running the following commands in this order:
-1. `services start mysqld`
-2. `services start httpd`
-3. `services start openmrs`
-4. `services start bahmni-reports`
+1. `services httpd start`
+2. `services mysqld start`
+3. `services openmrs start`
+4. `services bahmni-reports start`
 
 Now you should be able to see eRegister when you browse to http://server_IP/bahmni/home. *you'll use the IP address of your server*  
 
