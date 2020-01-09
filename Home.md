@@ -16,9 +16,10 @@ Before we follow the steps on how to prepare the server, we first have to instal
 * A container is a running instance of an image. The last step is to run our image to make container with `docker run -e container_name=openmrseregister -it -d --restart always -p 443:443 -p 80:80 -p 8069:8069 -p 8000:8000 --privileged --name openmrseregister -v openmrseregister:/openmrseregister omrsregrepo/bahmni_base:10122019 /bin/bash`
 * To check that indeed we have a container running, you can do `docker ps`. 
 * Navigate into the container using the command,`docker exec -it openmrseregister bash`
-* Once you have landed into the container start mysqld service, login to a database without a password and then run the command below:
+* Once you have landed into the container, make sure that you're in the / directory and then start mysqld service with `services mysqld start`, login to a database without a password and then run the command below:
 * `source openmrs.sql`
 * After running the command above, do `use openmrs` and then do `source OpenMRS_Start_up_Schema_V1.sql`
+
 
 ## Starting Services
 Often times, we're going to encounter situations where a container is running but the services inside the container are not, to start your services running the following commands in this order:
