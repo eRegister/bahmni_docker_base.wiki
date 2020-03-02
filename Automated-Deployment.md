@@ -1,3 +1,5 @@
 ## Configuring our Server to be ready to accept new Images pushed to Docker Hub
 
-CONTENT LOADING....
+Currently all of our config files seem to be working from here: 
+`/var/www/bahmni_config`
+We will leave that directory as is and resolve everything using symbolic links.
