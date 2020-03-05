@@ -1,5 +1,3 @@
-The underlying server hosting the docker container has to be configured to ensure that when the system bootstraps, the services inside the container are also bootstrapped. Below is steps to be taken to ensure that all services are bootstrapped:
-
 ### 1. Automated Pulling of Latest Changes from GitHub Repo
 
 * Get into the container by running `docker exec -it openmrseregister bash`. In the container, you'll land in `/` directory
