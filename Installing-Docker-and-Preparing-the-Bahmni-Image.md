@@ -5,9 +5,9 @@
 ## Pulling the docker image and running it as a container
 * In situations of poor internet connectivity where we're committing and sharing images using sneakernet, please follow the guide in [here](Working-with-Docker-Images-Locally)
 * To pull the docker, it's not necessary to login from the terminal, just run the following:
-`docker pull omrsregrepo/bahmni_base:10122019`
+`docker pull omrsregrepo/bahmni_base:25012020_release`
 * After the image has been pulled you should be able to see it when you do `docker images`
-* A container is a running instance of an image. The last step is to run our image to make container with `docker run -e container_name=openmrseregister -it -d --restart always -p 443:443 -p 80:80 -p 8069:8069 -p 8000:8000 --privileged --name openmrseregister -v openmrseregister:/openmrseregister omrsregrepo/bahmni_base:10122019 /bin/bash`
+* A container is a running instance of an image. The last step is to run our image to make container with `docker run -e container_name=openmrseregister -it -d --restart always -p 443:443 -p 80:80 -p 8069:8069 -p 8000:8000 --privileged --name openmrseregister -v openmrseregister:/openmrseregister omrsregrepo/bahmni_base:25012020_release /bin/bash`
 * To check that indeed we have a container running, you can do `docker ps`. 
 * Navigate into the container using the command,`docker exec -it openmrseregister bash`
 * Once you have landed into the container, make sure that you're in the / directory and then start mysqld service with `services mysqld start`, login to a database without a password and then run the command below:
@@ -17,10 +17,10 @@
 
 ## Starting Services
 Often times, we're going to encounter situations where a container is running but the services inside the container are not, to start your services running the following commands in this order:
-1. `services httpd start`
-2. `services mysqld start`
-3. `services openmrs start`
-4. `services bahmni-reports start`
+1. `service httpd start`
+2. `service mysqld start`
+3. `service openmrs start`
+4. `service bahmni-reports start`
 
 Now you should be able to see eRegister when you browse to http://server_IP/bahmni/home. *you'll use the IP address of your server*  
 
