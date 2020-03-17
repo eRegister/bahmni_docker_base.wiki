@@ -1,1 +1,1 @@
-we're all invited to write something in this page. the pages are in Markdown. 
+we're all invited to write something in this page. The pages are written in Markdown or you can just use the WYSIWYG editor with buttons for formating
