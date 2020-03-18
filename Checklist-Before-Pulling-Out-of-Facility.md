@@ -54,6 +54,7 @@ Below is a checklist of things that should be done and how to do them during rol
     * tiktok.com
     * twitter.com
     Browse to http://192.168.8.1 and login, then go to Settings -> Security -> Domain Name Filter, make sure the Blacklist radio button is selected, then Add the domains. Don't forget to change status to "on". 
+    
     NB: Make sure "Enable Domain Name Filter" is enabled in here Settings -> Firewall Switch
 
     
