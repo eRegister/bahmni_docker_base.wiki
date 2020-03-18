@@ -26,14 +26,14 @@ Below is a checklist of things that should be done and how to do them during rol
 
     *  ssh in to the server with `ssh openmrs@IPADDRESS` and then get into the running container with `sudo docker exec -it openmrseregister bash` then `vi /var/www/bahmniapps/i18n/home/locale_en.json` and then `mysql -u root -p` enter password when prompted, then `use openmrs` and then run this query to see all location for your site. For example if you're in Lithipeng Health Center you can run `select location_id, name, description, retired from location where description like '%lithipeng%'`  and then you'll something like this:
 
-    +-------------+-----------------+--------------+---------+
-    | location_id | name            | description  | retired |
-    +-------------+-----------------+--------------+---------+
-    |         554 | Lithipeng HC    | Lithipeng HC |       1 |
-    |         555 | ART/TB Clinic   | Lithipeng HC |       1 |
-    |         556 | MCH Clinic      | Lithipeng HC |       1 |
-    |         557 | HTS General OPD | Lithipeng HC |       1 |
-    +-------------+-----------------+--------------+---------+
+    +-------------+-----------------+--------------+---------+\
+    | location_id | name            | description  | retired |\
+    +-------------+-----------------+--------------+---------+\
+    |         554 | Lithipeng HC    | Lithipeng HC |       1 |\
+    |         555 | ART/TB Clinic   | Lithipeng HC |       1 |\
+    |         556 | MCH Clinic      | Lithipeng HC |       1 |\
+    |         557 | HTS General OPD | Lithipeng HC |       1 |\
+    +-------------+-----------------+--------------+---------+\
     
     4 rows in set (0.00 sec)
     
