@@ -34,6 +34,7 @@ Below is a checklist of things that should be done and how to do them during rol
     |         556 | MCH Clinic      | Lithipeng HC |       1 |
     |         557 | HTS General OPD | Lithipeng HC |       1 |
     +-------------+-----------------+--------------+---------+
+    
     4 rows in set (0.00 sec)
     
     Then update retired to be 0 with `update set location retired=0 where location_id=554 AND location_id=555 AND location_id=556 AND location_id=557;`
