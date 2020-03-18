@@ -38,5 +38,5 @@ Below is a checklist of things that should be done and how to do them during rol
     * youtube.com
     * instagram.com
     * tiktok.com
-    Browse to 192.168.8.1 and login, then go to Settings -> Security -> Domain Name Filter, make sure the Blacklist radio button is selected, then Add the domains
+    Browse to http://192.168.8.1 and login, then go to Settings -> Security -> Domain Name Filter, make sure the Blacklist radio button is selected, then Add the domains
     
