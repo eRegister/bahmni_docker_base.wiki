@@ -29,9 +29,9 @@ Below is a checklist of things that should be done and how to do them during rol
     +-------------+-----------------+--------------+---------+  
     | location_id | name            | description  | retired |  
     +-------------+-----------------+--------------+---------+  
-    |         554 | Lithipeng HC    | Lithipeng HC |       1 |  
-    |         555 | ART/TB Clinic   | Lithipeng HC |       1 |  
-    |         556 | MCH Clinic      | Lithipeng HC |       1 |  
+    |→→→→→→→→→554 |→→Lithipeng HC→→→|→→Lithipeng HC |→→→→→→1 |  
+    |         555 |→→ART/TB Clinic   | Lithipeng HC |       1 |  
+    |         556 |→→MCH Clinic      | Lithipeng HC |       1 |  
     |         557 | HTS General OPD | Lithipeng HC |       1 |  
     +-------------+-----------------+--------------+---------+  
     
