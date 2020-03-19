@@ -8,21 +8,25 @@ Below is a checklist of things that should be done and how to do them during rol
     
     * ...CONTENT LOADING....
 
-3. Configure static IP address
+3. Configure Services to Start When the Server Boots
+ 
+    * ...CONTENT LOADING....
+
+4. Configure static IP address
     
     * ...CONTENT LOADING....
 
-4. Changing the login name of eRegister
+5. Changing the login name of eRegister
 
     ssh in to the server with `ssh openmrs@IPADDRESS` and then get into the running container with `sudo docker exec -it openmrseregister bash` then `vi /var/www/bahmniapps/i18n/home/locale_en.json` and then look for `LOGIN_PAGE_HEADER_TEXT` variable and change it accordingly.
 
-5. Create usernames for all health facility staff
+6. Create usernames for all health facility staff
 
     * browse to IPADDRESS/openmrs and login
     * when logged in, go to Administration -> Manage Users -> Add User. Don't forget to search for the user's account before adding a new user account
     * check on appropriate roles
 
-6. Enabled appropriate "locations" for login into the system
+7. Enabled appropriate "locations" for login into the system
 
     *  ssh in to the server with `ssh openmrs@IPADDRESS` and then get into the running container with `sudo docker exec -it openmrseregister bash` then `vi /var/www/bahmniapps/i18n/home/locale_en.json` and then `mysql -u root -p` enter password when prompted, then `use openmrs` and then run this query to see all location for your site. For example if you're in Lithipeng Health Center you can run `select location_id, name, description, retired from location where description like '%lithipeng%'`  and then you'll something like this:
 
@@ -41,11 +45,11 @@ Below is a checklist of things that should be done and how to do them during rol
 
     NB: Creation of locations is managed centrally and your role is just to enable/disable locations so that we mantain identical schemas of the database across all health facilities in the country. This will help in making Health Information Exchange easy. 
 
-7. Automated Backups
+8. Automated Backups
     
     *  ...CONTENT LOADING....
 
-8. Blocking The Following Social Media Sites on the Wi-Fi router:
+9. Blocking The Following Social Media Sites on the Wi-Fi router:
 
     * whatsapp.com
     * facebook.com
