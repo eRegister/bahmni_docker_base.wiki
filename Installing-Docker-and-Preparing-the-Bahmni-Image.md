@@ -1,6 +1,6 @@
 # Installing Docker
 
-[Installation Video](https://asciinema.org/a/CZiacOPBRcmlOtjaVXcFUFohr)
+[![asciicast](https://asciinema.org/a/CZiacOPBRcmlOtjaVXcFUFohr.svg)](https://asciinema.org/a/CZiacOPBRcmlOtjaVXcFUFohr)
 
 * To install Docker, please follow the instructions detailed in https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04. _these instructions were written for Ubuntu 16 but work perfectly for Ubuntu 18_
 
